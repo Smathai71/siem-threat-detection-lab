@@ -1,1 +1,1 @@
-# siem-threat-detection-lab
+siem-threat-detection-lab
